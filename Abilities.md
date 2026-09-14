@@ -1,5 +1,6 @@
 # Abilities
 Abilities can help or hurt the players progression towards the goal.
+After every turn (after you play a game) the player gets a opportunity to use a ability token, which is obtained after each turn, to spin a random ability from list.
 
 ### Types of abilities:
 - +$500
