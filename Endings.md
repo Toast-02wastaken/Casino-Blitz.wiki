@@ -1,4 +1,3 @@
-# Endings
 Endings are earned at the end of the game, which there are only 3 currently in game.
 
 ### Ending 1: Good Ending
