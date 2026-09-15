@@ -12,6 +12,7 @@ Once you place a bet, the game will spin 3 slots with the equal chance of gettin
 Once the game begins, you are promoted to choose **Heads or Tails**. Then a coin will be flipped **with EQUAL odds** _(Dev note: I know the odds of a real coin aren't exactly 50.50 but I didn't want to do that coding)_ In order to win you need to successfully guess the right side of the coin.
 
 ### Roulette
+Once the bet is placed, the player is prompted to choose **red or black**, and it randomly chooses a color. Unlike real Roulette, you can't choose specific numbers, and green doesn't exist.
 
 
 
