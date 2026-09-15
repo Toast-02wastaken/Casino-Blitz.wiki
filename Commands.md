@@ -8,4 +8,4 @@ Fun fact, this command is automatically ran at the start of every game to keep t
 Exit simply exits the game. That is it. It just runs **sys.exit**
 
 ### Change Win Amount
-Change win amount lets you change the win amount of money to what ever you like. This command is considered cheating, and invalidates your run if used. This is because you can simple put the win amount to 0 or 1 and immediately wins for you. Winning with this invalidation results in the [[You Cheated Ending]]
+Change win amount lets you change the win amount of money to what ever you like. This command is considered cheating, and invalidates your run if used. This is because you can simple put the win amount to 0 or 1 and immediately wins for you. Winning with this invalidation results in the [Cheated Ending](Endings)
