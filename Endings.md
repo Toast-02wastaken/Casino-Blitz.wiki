@@ -7,4 +7,4 @@ This is earned after beating the game by earning $10.000 (or **check_Win()** ret
 This ending is earned after running out of money (or when check **money <= 0 runs** True)
 
 ### Ending 3: You Cheated Ending
-This ending is by beating the game (**check_Win()** returning True) after modifying the game with a command that **invalidates your run**
+This ending is by beating the game (**check_Win()** returning True) after modifying the game with a [command](Commands) that **invalidates your run**
